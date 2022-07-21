@@ -61,7 +61,7 @@ By the way, just to not get confused, `value` can be **any** type. It can also b
 ## `les (variable1) (variable2)`
 ### It's what you would expect, the variable is a boolean and this sets that variable to the outputted bool. Equivalent to (variable1 < variable2) on Lua.
 
-## len (writeto) (string)
+## `len (writeto) (string)`
 ### Gets the length of a string. The `string` argument will be converted to a string if it isn't one already.
 
 ## `clrenv`
