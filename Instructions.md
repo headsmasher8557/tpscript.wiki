@@ -64,6 +64,10 @@ By the way, just to not get confused, `value` can be **any** type. It can also b
 ## `len (writeto) (string)`
 ### Gets the length of a string. The `string` argument will be converted to a string if it isn't one already.
 
+## `chk (writeto) (type) (variable1) (variable2)`
+### Basically all comparison instructions in one.
+### All possible types are: `$equ` `(a == b)`, `$grt` `(a > b)`, `$lss` `(a < b)`, `$egrt` `(a >= b)` and `$elss` `(a <= b)`.
+
 ## `clrenv`
 ### I don't know why i made this instruction either...
 
