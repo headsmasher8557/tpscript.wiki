@@ -61,6 +61,12 @@ By the way, just to not get confused, `value` can be **any** type. It can also b
 ## `cmt`
 ### Doesn't do anything lol. Use it as a comment i guess.
 
+## `jmp label`
+### Jumps to the label. (Labels are set using "::label", see example script on [README.md](https://github.com/headsmasher8557/tpscript/blob/main/README.md))
+
+## `jmpif (boolean) label`
+### Acts the same as `jmp`, but it only jumps if `boolean` is true.
+
 # Deprecated instruction list
 
 These instructions are not being supported anymore. Use these if you want an alternative for whatever reason.
